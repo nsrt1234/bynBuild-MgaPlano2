@@ -1,0 +1,15 @@
+name: pes_tactics_pro
+description: برنامج خطط بيس الاحترافي، ترتيب المراكز والأساليب، أكثر من 1000 خطة، خطط الديفيجن، خطط التصنيف، ولاعبوك.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.3
+
+flutter:
+  uses-material-design: true
